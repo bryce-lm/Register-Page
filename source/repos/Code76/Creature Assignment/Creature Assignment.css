@@ -1,0 +1,214 @@
+body{
+    background-color: darkblue;
+  
+}
+.body{
+   width: 312px;
+  height: 156px;
+  -webkit-border-radius: 200px / 150px;
+  -moz-border-radius: 100px / 0px;
+  border-radius: 500px / 250px;
+ margin-left: 80px;
+	margin-top: 200px;
+ background: repeating-linear-gradient(to right, #ad51d8,  #d8d651);
+}
+.fin{
+  width: 0;
+  height: 0;
+  border-top: 56px solid transparent;
+  border-left: 112px solid #ad51d8;
+  border-bottom: 56px solid transparent;
+   margin-left: -280px;
+	margin-top: -130px;
+}
+.fin2{
+  width: 0; 
+   height: 0; 
+   border-top: 112px solid #d8d651; 
+   border-right: 112px; 
+  margin-left: 120px;
+	margin-top: -25px;
+}
+.head{
+   width: 0;
+  height: 0;
+  border-top: 56px solid transparent;
+  border-right: 112px solid darkblue;
+  border-bottom: 56px solid transparent;
+   margin-left: 350px;
+	margin-top: -208px;
+}
+.eye{
+   width: 25px;
+  height: 25px;
+  background: white;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+   margin-left: 250px;
+	margin-top: -108px;
+}
+.pupil{
+   width: 15px;
+  height: 15px;
+  background: black;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+   margin-left: 250px;
+	margin-top: -20px;
+}
+.wave1{
+    width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-left: -895px;
+	margin-top: -280px;
+}
+.wave2{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: -700px;
+}
+.wave3{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: -500px;
+}
+.wave4{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: -300px;
+}
+.wave5{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: -100px;
+}
+.wave6{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: 100px;
+}
+.wave7{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: 290px;
+}
+.wave8{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: 90px;
+}
+.wave9{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: 180px;
+}
+.wave10{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -110px;
+  margin-left: 270px;
+}
+.wave11{
+  width: 112px;
+  height: 112px;
+  background: lightskyblue;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top: -115px;
+  margin-left: 360px;
+}
+.sun{
+  width: 35px;
+  height: 35px;
+  background: yellow;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  border-radius: 60px;
+  margin-top:-95px;
+  margin-left: -1230px;
+  font
+}
+.seagrass1{
+  width: 30px; 
+  height: 100px; 
+  border-radius: 1000%; 
+  box-shadow: 5px 4px 0 0 green;
+  margin-left: 190px;
+  margin-top:323px;
+  transform:rotate(15deg);
+}
+.seagrass2{
+  width: 30px; 
+  height: 100px; 
+  border-radius: 1000%; 
+  box-shadow: 5px 4px 0 0 green;
+  margin-left: 210px;
+  margin-top:-100px;
+}
+.seagrass3{
+  width: 30px; 
+  height: 100px; 
+  border-radius: 1000%; 
+  box-shadow: 5px 4px 0 0 green;
+  margin-left: 190px;
+  margin-top:-100px;
+  transform: rotate(-15deg);
+}
+.sand{
+  width: 1020px;
+  height: 90px;
+  background: tan;
+  margin-top: 250px;
+  margin-left: -20px;
+}

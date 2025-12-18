@@ -1,0 +1,23 @@
+body{
+    background-color: darkgray;
+    font-family: cursive;
+}
+.Info{
+    background-color: rgba(0, 76, 139, 0.555);
+}
+.Pets{
+    background-color: rgba(0, 76, 139, 0.555);
+}
+
+.Arizona{
+    background-color: rgba(0, 76, 139, 0.555);
+}
+
+.Coding{
+    background-color: rgba(0, 76, 139, 0.555);
+
+}
+
+.formSection{
+    padding: 8px;
+}

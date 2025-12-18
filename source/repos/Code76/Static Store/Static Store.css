@@ -1,0 +1,89 @@
+body{
+    background-color: rgb(0, 0, 0);
+    border-color: rgb(0, 0, 0);
+}
+.border{
+    border-color: rgb(0, 0, 0);
+}
+.header{
+    background-color: rgba(0, 0, 0, 0.452);
+    background-image: url(https://dublinroasterscoffee.com/wp-content/uploads/2019/01/Dublin-Roasters-Beans.jpg);
+    background-size: 1000px;
+    color: white;
+    padding: 2.8em 0 0.5em;
+	margin: 0 0 2em;
+    width: 100%;
+    text-align: center;
+    font-family: fantasy;
+    border-style: solid;
+    position: relative;
+    border-color: rgb(255, 255, 255);
+    height: 140px;
+}
+.banner{
+    content: icon;
+    background-color: rgba(190, 102, 50, 0.87);
+    padding: 2.8em 0 0.5em;
+    padding-top: -100cm;
+    margin: 0 0 2em;
+    bottom: 3px;
+    width: 100%;
+    position: relative;
+    border-color: rgb(255, 255, 255);
+    border-style: solid;
+    font-family: sans-serif;
+    color: white;
+    text-align: center;
+}
+nav#topButtons{
+    color: lightblue;
+    display: inline-block;
+    border-radius: 10cm;
+}
+.header{
+    padding: 2.8em 0 0.5em;
+	margin: 0 0 2em;
+    width: 100%;
+    text-align: center;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+}
+.option1{
+    padding: 2.8em 0 0.5em;
+    padding-top: -100cm;
+    margin: 0 0 2em;
+    bottom: 500px;
+    width: 100%;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+    background-color: rgba(190, 102, 50, 0.87);
+    font-family: sans-serif;
+    color: white;
+}
+.img1{
+    right: 150px;
+    position: absolute;
+    top: 465px;
+}
+.option2{
+    padding: 2.8em 0 0.5em;
+    padding-top: -100cm;
+    margin: 0 0 2em;
+    bottom: 500px;
+    width: 100%;
+    border-style: solid;
+    border-color: rgb(255, 255, 255);
+    background-color: rgba(190, 102, 50, 0.87);
+    font-family: sans-serif;
+    color: white;
+}
+.img2{
+    right: 150px;
+    position: absolute;
+    top: 720px;
+}
+.secButton{
+    right: 150px;
+    position: absolute;
+    top: 877px;
+}
